@@ -1,8 +1,9 @@
 <h1 align="center">Hi, I'm Garvit Manral 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; AI Software Engineer</b> · Bengaluru / Delhi NCR, India<br>
-  I build distributed backends, cloud infrastructure, and LLM-powered systems.
+  <b>Backend &amp; AI Software Engineer</b><br>
+  I build distributed backends, cloud infrastructure, and LLM-powered systems.<br>
+  Comfortable on the frontend too and can work full-stack — backend and infra is where I do my best work.
 </p>
 
 <p align="center">
@@ -16,10 +17,9 @@
 ### About
 
 - 🎓 B.Tech in Computer Science, **Jaypee Institute of Information Technology** (2022–2026)
-- 🛠️ Ex **Software Engineer Intern** and **DevOps Engineer Intern** at **HyperVerge** — Video KYC platform
-- 🚀 Ex **Founding Software Engineer Intern** at **Enfold AI** — Android + Next.js, 0→1 product
-- 🔭 **Currently building [ProdFlow](https://github.com/GarvitManralDev/ProdFlow)** — a production-grade DevOps platform: a 3-tier app shipped the way real systems are, from commit to a monitored, secured, auto-deployed service on AWS
-- 💬 Ask me about Spring Boot microservices, Kubernetes on EKS, Terraform, GitOps, or RAG architectures
+- 🛠️ Ex **Software Engineer Intern** and **DevOps Engineer Intern** at **HyperVerge**
+- 🚀 Ex **Software Engineer Intern** at **Enfold AI**
+- 💬 Happy to talk about Spring Boot microservices, Kubernetes on EKS, Terraform, GitOps, or RAG architectures
 
 ---
 
@@ -40,13 +40,11 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Backend**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
@@ -62,14 +60,6 @@
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Observability &amp; Reliability**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Tempo](https://img.shields.io/badge/Tempo-F46800?style=flat-square&logo=grafana&logoColor=white)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
 **AI &amp; LLM**
 
@@ -99,29 +89,6 @@
 | **[ATLAS Enterprise AI](https://github.com/GarvitManralDev/ATLAS-Enterprise-AI)** | RAG knowledge assistant on a 5-node LangGraph pipeline with guardrails, relevance thresholding, and source-cited answers over documents embedded with Bedrock Titan. | Python · FastAPI · LangGraph · Bedrock · Pinecone · PostgreSQL |
 | **[Multi-Provider LLM Gateway](https://github.com/GarvitManralDev/Multi-Provider-LLM-Intelligent-Gateway)** | LLM gateway exploring multi-provider integration, fallbacks, cost tracking, caching, intelligent routing, and load balancing. | Python · LiteLLM · LangChain |
 | **[Streaming LLM API](https://github.com/GarvitManralDev/Streaming-LLM-API)** | Production-ready LLM API patterns: API-key auth, rate limiting, retries, timeouts, SSE streaming, and idempotency. | Python · FastAPI · SSE |
-
----
-
-### Experience Highlights
-
-- Cut log storage spend by an estimated **$1,500/month** by archiving **64 TB** of ELK and access logs to S3 Glacier Deep Archive
-- Accelerated CI builds by up to **80%** with Docker Buildx remote caching across services
-- Cut CI queue time by **20–30 min** across 7 services with Terraform-provisioned Manager–Worker runner infrastructure
-- Owned **Agentless VKYC** end-to-end across dev and prod — 40+ fixes and features, 8 backend modules, 2 production platforms
-- Held **90%+ test coverage** across 120+ Playwright and LocalStack tests over 10+ production deployments
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GarvitManralDev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GarvitManralDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GarvitManralDev&theme=tokyonight&hide_border=true" alt="Streak">
-</p>
 
 ---
 
