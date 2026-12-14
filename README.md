@@ -88,7 +88,6 @@
 | **[Gatekeeper — Multi-Tenant API Gateway](https://github.com/GarvitManralDev/Smart-Api-Gateway-SpringBoot)** | Three Spring Boot microservices letting organizations register backend APIs and self-manage routing, rate limits, and traffic policies. Kafka propagates config changes for sub-second zero-restart route reloads. | Java · Spring Boot · Kafka · Redis · MySQL · MongoDB · Docker |
 | **[ATLAS Enterprise AI](https://github.com/GarvitManralDev/ATLAS-Enterprise-AI)** | RAG knowledge assistant on a 5-node LangGraph pipeline with guardrails, relevance thresholding, and source-cited answers over documents embedded with Bedrock Titan. | Python · FastAPI · LangGraph · Bedrock · Pinecone · PostgreSQL |
 | **[Multi-Provider LLM Gateway](https://github.com/GarvitManralDev/Multi-Provider-LLM-Intelligent-Gateway)** | LLM gateway exploring multi-provider integration, fallbacks, cost tracking, caching, intelligent routing, and load balancing. | Python · LiteLLM · LangChain |
-| **[Streaming LLM API](https://github.com/GarvitManralDev/Streaming-LLM-API)** | Production-ready LLM API patterns: API-key auth, rate limiting, retries, timeouts, SSE streaming, and idempotency. | Python · FastAPI · SSE |
 
 ---
 
