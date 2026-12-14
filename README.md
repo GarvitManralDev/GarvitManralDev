@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Garvit Manral 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; AI Software Engineer</b><br>
+  <b>AI Software Engineer</b><br>
   I build distributed backends, cloud infrastructure, and LLM-powered systems.<br>
   Comfortable on the frontend too and can work full-stack — backend and infra is where I do my best work.
 </p>
